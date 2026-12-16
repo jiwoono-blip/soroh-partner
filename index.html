@@ -403,7 +403,7 @@ footer{padding-block:28px 40px;color:var(--mut);font-size:13px}
 <label class="rf">하고 싶은 말<span class="opt">(선택)</span><textarea name="note" maxlength="1000" rows="3"></textarea></label>
 <input name="website" class="rhp" tabindex="-1" autocomplete="off" aria-hidden="true">
 <div class="ragree"><label class="ro"><input type="checkbox" name="agree" required><span><b>[필수]</b> 개인정보 수집·이용에 동의해요</span></label>
-<ul><li>수집 항목: 이름(활동명), 휴대폰 번호, 유형, 활동 채널 링크, 팔로워·구독자 수, 제품 경험 여부, 하고 싶은 말(적은 경우)</li><li>이용 목적: 신청 검토와 선정 결과 안내, 할인코드·전용 링크 발송</li><li>보관 기간: 파트너 활동 종료 후 1년, 선정되지 않으면 결과 안내 후 3개월</li><li>동의하지 않을 수 있지만, 동의하지 않으면 신청할 수 없어요.</li></ul></div>
+<ul><li>수집 항목: 이름(활동명), 휴대폰 번호, 활동 채널 링크</li><li>이용 목적: 신청 검토와 선정 결과 안내, 할인코드·전용 링크 발송</li><li>보관 기간: 파트너 활동 종료 후 1년, 선정되지 않으면 결과 안내 후 3개월</li><li>동의하지 않을 수 있지만, 동의하지 않으면 신청할 수 없어요.</li></ul></div>
 <p class="rerr" id="applyErr" role="alert"></p>
 <button class="rbtn rsub" type="submit">신청서 보내기</button>
 <p class="rnote rc">궁금한 점은 <a href="https://pf.kakao.com/_yxhxjIn/chat" target="_blank" rel="noopener">소로 카카오 채널</a>로 문의해 주세요.</p>
@@ -496,7 +496,7 @@ footer{padding-block:28px 40px;color:var(--mut);font-size:13px}
 
 <script>
 {
-const D = {"updated":"2026-12-16 17:49","start":"2026-12-01","iter":310000,"sample":false,"box":{"bfaeb2ba309d97f27df0cd59cb9c657a34e5ec45ed2b9947d51fcda809bd6dd2":{"s":"kkj7RiibVuwBLFMVoOnEQg==","i":"VDjDoXoU+krOAfF+","c":"MJYk3GgUh8cH+2BS8TNdj4fl5+q4HETys0p4ZG53rIg5n2NMm4UU+sEZSil65ehVImg/ugFfVSTRhPHrU2Z8f3o1cGUN6E078IQ7pq1qj1hAkEIgL6oHP9QD/+3eDGF/2VsWKr0DA1pjROlrgzjhBncq9nfe1T/bB9EWirgCut7CQOT/Kgs4X1Vg7DxiaAvBrg6sqeDHe/w2xXvhOdQkXECgsqApCO5Kejr/pvrHcaFB4QRnn2uEnSujwhh5Ab4Sj0vFYZKmdoPtaHWD1JoGwpTJ3q7FAPOiq1vZd/ZCqSyNe6tBi7An7+rwOSSxDNoAYROhT9SF3mGryc1YUT9r9xyENmytPAokUWUCLIOzt10diMYFjj+uP9nEQNAOHHGP+Zx2bp6M+1E+O2E+kKr5e8Q2rg9XZJNUxG4DGiPoRG58KZOoMGTft0oPMBMKzKAWF0GC0D5yK5AgwfABkjbXhHCVxdPFiQ6FocbhrJJYbFuXGzbSnAPBBOkOTJ1IaEN+RqxqgKvDLPF80KdQ9N2TuKC/taBzJe0Rjl9B5DW68pKPICpSJ8tNEN1/LgoTQ2y1IRCIBfPFiAMr57iKl2ZsNX9IiYSg//SLZrqoKphDvv/s/wLZCJDJBYYsbfxX7RhoIFB8aNzZa9Uj82JCz247HyHIWUrfISIRl5iZlytxT/MDgCr7MeqnIwM3G3xiPC6OccgJXqYd7pwciEeZh2UJIej0tKFMJy0aNmQ4NS//L7FV0uE6"}}};
+const D = {"updated":"2026-12-16 17:49","start":"2026-12-01","iter":310000,"sample":false,"box":{"bfaeb2ba309d97f27df0cd59cb9c657a34e5ec45ed2b9947d51fcda809bd6dd2":{"s":"zG0y0rylDh9bbFM8JO7d3g==","i":"DB4Rt4+HEh6rytaI","c":"ub6ZjdLTiJmbp/KXundjYmMUaRPXbPEdAlYHvan5Ky0+qn9tulFVRmSb9vQWPTle6a9zEoLF1gjZTKF0nBIuKqH4KqyvZazdiyp6iiAi+ojChnBnxvkrBi4EXPI1yfBb05Sj4xO9x4slefpDZZkoB4aaFlaOXDGnH4mey/JlGuqDhfEnHbST8wB19MmKh+dT1/JbgBXVeeu4JGgiDG/mofTBA98brr7Z1lp+UvQFp/m74j/dRzJeieSOftuyxZ4cvK4kucXOTmFRXGPDQ1Y4rrWlmx7Kvmdk/JG8M5oynnaL6jNGfUCsnYbo3hVOzrpq5WNhtwgqTOe1c5WNIpHOOUDFRu7oXNqlZcy72cFzL+JUCkQJWS8Byhs6vhQqgOmFVtUlb4yjTIWZ7uw5WReNAo+5O0LiEZtiMIkyMua4ImOlujiI3JBlu6IlSWeO5YwZTBL4aw5OQimrdI6JBH/Vbn9ByfTCLCHWoVdsOaSjzB4ysqOkpxyUNgXrhHpj6RUoESKaNFI92hPCJ5uX5CqTocMyIB0/CJJXZB2eVVOuoihaZcXgI0Z58jb2O1B1j4SkmbFZvDJCpw68ClPfp6MUalyLhYUw57d+JaqKp3IngahBonPUQrDRYGE+mAdZ3WIFzleYEC1+ZhKdCFJxieCkaGfFGv3wXhJUlhLrAYcgHwfg67M1IKiIEG90QpofT7TfMDOjgKCZA0OMDXxfLP+pznAKkB6UrPWUxdg+IWALLc9t9gx9"}}};
 const $ = (id) => document.getElementById(id);
 const won = (n) => n.toLocaleString('ko-KR') + '원';
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
