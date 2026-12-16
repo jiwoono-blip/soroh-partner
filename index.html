@@ -2,7 +2,7 @@
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <meta name="referrer" content="no-referrer">
-<title>소로 파트너 성과 조회</title>
+<title>소로 파트너 · 추천하고 수수료 받기</title>
 <meta name="claude:search" content="소로 파트너(앰배서더·크리에이터)가 본인 전용 링크로 그 코드로 들어온 주문, 결제금액, 예정 수수료와 지급일을 확인하는 조회 페이지. 제품을 마시는 모델 사진이 있는 로그인 화면, 큰 수수료 숫자와 월별 막대, 주문 목록, 코드 복사·안내 문구가 있는 할인 코드 영역으로 구성된 제휴 성과 대시보드입니다.">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
 <style>
@@ -49,6 +49,60 @@ label{display:block;font-size:14px;font-weight:600;margin:16px 0 6px}
 .note{font-size:14px;color:var(--mut);margin:8px 0 0}
 .note a{font-weight:600}
 .demo{background:var(--bluebg);color:var(--ink);font-size:14px;padding:12px 14px;border-radius:12px;margin-top:18px}
+
+/* 모집 화면(12/16 사용자: 주소만 치면 파트너 모집) */
+.rhero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:min(92vh,880px);min-height:min(92dvh,880px)}
+.rhero .side>div{max-width:460px}
+.rhero h1{font-size:clamp(30px,3.6vw,48px);line-height:1.18}
+.rhero h1 span{white-space:nowrap}
+.rhero .lead{color:var(--mut);margin:18px 0 28px;font-size:17px;max-width:24em}
+.cta{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:#a3262f;color:#fff;text-decoration:none;font-weight:700;font-size:17px;border-radius:999px;min-height:56px;padding:0 28px}
+.cta:hover{filter:brightness(1.08)}
+.small{font-size:14px;color:var(--mut);margin:12px 0 0}
+.cap{font-size:13px;color:var(--mut);margin-top:36px;padding-top:16px;border-top:1px solid var(--line)}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:.08em;color:var(--red);margin:0 0 10px}
+.tiers{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:6px 0 20px}
+.tiers>div{border:1px solid var(--line);border-radius:18px;padding:20px 18px;background:var(--card)}
+.tiers>div:last-child{background:#101921;color:#fcfcfa;border-color:light-dark(#101921,#e9737b)}
+.tiers h3{font-size:18px}
+.tiers .cond{font-size:13px;color:var(--mut);margin:2px 0 14px}
+.tiers>div:last-child .cond{color:inherit;opacity:.7}
+.tiers .r1{font-size:clamp(34px,4vw,44px);font-weight:700;color:var(--red);line-height:1;letter-spacing:-.03em}
+.tiers>div:last-child .r1{color:#e9737b}
+.tiers .r1 small,.tiers .r2 small{font-size:13px;font-weight:600;letter-spacing:0;color:var(--mut);margin-left:6px}
+.tiers>div:last-child small{color:inherit;opacity:.7}
+.tiers .r2{font-size:20px;font-weight:700;margin-top:8px}
+.two{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(20px,3vw,48px);align-items:start}
+.pay2{background:var(--bluebg);border-radius:18px;padding:24px}
+.pay2 h3{font-size:19px;margin-bottom:10px}
+.pay2 ol{margin:0;padding-left:20px}.pay2 li{margin:4px 0}
+.big5{font-size:clamp(64px,10vw,120px);font-weight:700;line-height:1;letter-spacing:-.05em;color:#e9737b}
+.chip{display:inline-block;background:#fcfcfa;color:#101921;font-weight:700;font-size:14px;border-radius:999px;padding:6px 14px;margin-top:16px}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{border:1px solid var(--line);border-radius:18px;padding:26px;background:var(--card)}
+.card .tag{display:inline-block;font-size:13px;font-weight:700;padding:3px 10px;border-radius:999px;background:var(--redbg);color:var(--red);margin-bottom:12px}
+.card h3{font-size:21px;line-height:1.35;margin-bottom:14px}
+.card ul{margin:0;padding-left:18px}.card li{margin:5px 0}
+.card .cap{margin-top:18px;padding-top:12px}
+.faq{border-top:1px solid var(--ink)}
+.cards,.faq{margin-top:22px}
+.faq p{max-width:44em}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;padding:18px 32px 18px 0;font-weight:700;font-size:17px;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:4px;top:50%;transform:translateY(-50%);font-size:24px;font-weight:400;color:var(--mut)}
+.faq details[open] summary::after{content:"−"}
+.faq p{margin:0 0 20px;color:var(--mut)}
+.endcta{text-align:center;padding-block:clamp(56px,8vw,96px)}
+.endcta h2{font-size:clamp(28px,4vw,40px);margin-bottom:12px}
+.endcta p{color:var(--mut);margin:0 0 26px}
+@media(max-width:760px){
+  .rhero{grid-template-columns:1fr;min-height:0}
+  .rhero .pic{min-height:52vh;background-position:center 18%}
+  .tiers{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .two,.cards{grid-template-columns:1fr}
+  .cta{width:100%}
+}
 
 /* 조회 화면 */
 #view{display:none}
@@ -150,7 +204,101 @@ footer{padding-block:28px 40px;color:var(--mut);font-size:13px}
 @media(prefers-reduced-motion:no-preference){.meter i,.mrow i{transition:width .5s ease}}
 </style></head><body>
 
-<section id="login">
+<div id="recruit" hidden>
+<section class="rhero">
+<div class="pic" role="img" aria-label="흰 옷을 입은 여성이 소로 제로 오미자샷 스틱을 입에 물고 있는 모습"><img class="logo" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAA+gAAADmCAMAAABxn187AAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAADNQTFRFEBkhTFNZh4yQw8XHHycv8PHxanB14eLjLjY9pairPURL0tTVW2FntLe5lpqdeX6D////pJOAKAAAABF0Uk5T/////////////////////wAlrZliAAAc50lEQVR42uyd6ZLkqA5GzeYV2/n+T3uzt5mavmWB7U8COeHXRHRMJWAd7UD3ujjcZHtjfPd1eGPMbjfnXrrG4jZr33M3fxYyvv+7t3Z14dVG+TG41dpovojbj49l7eSGtjmZo7vCuI1jRw//5kTDV3irK0OvxUTbxKkc4quNM/l9ZmOnpW0UHHRn5y5/mL3ejzBMe/ZS/Jv2IpPcf3oWf48fxo0YR8safztcOrgIzv7lMJKCthZxvpZfO77bb8evf5zYZzH9+qHvJ9H/+sdToK+9784P02+1ucBh7cfz67DyhOwdyxhrN4Pn7Mlv276v8oKUnqbnl/0ljWWfD/pyifKvolVJ6D5s5uoqfC8tS5Pv2Iaxa405iDBdl7S4CYdZIRnESijUNakEc133MM0gS1LYug/bzYVIs74wkv4D9m2pjPJ4c0WzLOtLYjoy0mKTXkUW6MFipc3EMpEiSF35fnkO6W/tu1fDuushi42T4JxpxqLQLOaUtunkMf8zNunESY9bx7iFamwGYMxbBT58sCNsQX4XM+u08y41DUca1qysu+WyKLIh+2Sws/f9UIfNULecIzWMDkqkQqyJyoGJ7Z9JkJYCfR3ZZEsQ9LBxLCMKrSD4TmLEgslSZxgWNE7FP4+c9iTyceMrCXpIZEa+VHn34/rtwRDzFgObU2Jk2LCdzIiFrDomdfIt6hJC1hPJbrnh6RiZBH31ZAvJ/29icFt+F0p1mBtj4m+dla20RFAfOqnRF4jVXe5ez39aU752K1dg1dcq0lA97VZ0V8z5TNdkMrsdhKxFBuZm375pc3VrutX3x/8skLM+nIalhzHGnPNm/CSNeQayc7Tr/yvUxdne1IB6qCINNZGeOwH6ciBdo81w8DLK1V5EjJL9DJFWWj8aMcubwf6WsgxvldVnO1pG0n8fklVzk2g+XraYUmWzK6WHRbOZVM6dAP3AEuZ37g47/QGMgBiZVNNkljUOqdZfb0sF6ackYcvr+/ViHUGpqMr3ea17y55YGHNJwZC2VGocen0k6N+L1nhON05jUdBpMRpPlVpXuvoz8hqNFWUylqzGQKGiEO1unWtBTLDuWaPlvZwtuwt6D9otAnXuXaBzPPG02UqU6HZO/90BfcOcJuBZICdHV3Qu5MtX8g/OjKkUWwXohkwUdPmcXwrejr0z3l0IO0N3CJk44jTqDhsEpptTRvYM4+rxtYyBXJdtoGdxftX5OQqUWXdhmamI+rq9IlFnNOrobM+QQp350BVpzm+ULMmon82oawX9OyHwN+zV5qV3wfLlyCnU+ewgPq2bQp2VdCo6v9mZQK5ra6CnOL/12b+1rzufuTCsxSMqxbipAT3ZqMJIumWtelO1lhga6P/IMUNyJvSCIZPzzJUjKv7nkSQW0FOttX6Q18OY6IeI/1mcLpWgO55PbsVA3wQoJFIAPO47U0fGMsrn3onfhAXRVApgaqD/9Hs8kxM3CYHeyzSCWNkmUq7WK/rOM45bE4iWZGQwRxj1voH++v6mCgwgkwTohOAarH0iAgSrB3RKMbKs5Djq8djyJBEgwD0VhaBbRkU78YNOuIXwnyMkqVcEOk06uDcg9FJ6mHS60HU2faB/1xg/wr7AxA368fVqLP3bu5zN4Dw1QZE+QhdC+FscNZhj9x1cUdAH+syr1Cde0I/DP6YC9yRGOuvxKKp5ZZfhnOco6bGDh02kqAN943ZDd07Q5bDLCNTB3iEr6GRGbpHAjqt7WEi1aAP928uvsMXUyAf6JBj+5QQLixrQvy21wIVVaqv+S3qUIF0b6JY/r/RFxfZSnLMeuhQSX+abDVb+fFwRzskMxPSpoAsY9K/f2zyBc8o7RAow9xUmkdukl+JchHRloFuRqW4sf7oY59QF/kAR5gadct6das4lSNcF+rcGnSEbGhl2oSDnlBDjilPcoFNt70aJMixHui7Qv4WFIY31R6EAd2EpelUKQTrs59lBfxFd77fDN5nw5njMzAkIXaDPUjOd0H9bALTSioYf9Imxlj4LFO9KKhpVoC9yt+8Y7C4cP4njpW4uZg8d+EEnXvq4ezG3ROL7soiETwN9F2h1/pP5ge5CKG0v6BB31wI6EaWvVe9NeadPFeijUIj+78aoSaqeSTEyzUIAdOLdp1tuySR6CrbILDSBvnD4bLQnxW2IesldZvYrBEAnHt698xCBRE0iZ+yM5xo1gb6JTnSDCelxT9csustUpTjoAH3iaHgvW1jLywiunwR6lJ3oCBLSoXwiLs2J0QE64btvcOmTfWk0ISrLB4Hu5ZLuf6hAeG6MahoYplsVoBObGdEIyAboSecvfAzoQycL+g+TDkjp7xXJEeGl3l+qCOg7PEg/bjDwBR5i77nS/4pAX6VBnxCgu66ORE9yOrfFWgR04gxbqE71YaezfgroVhr0t0m//a2P2yCKyBGngyECekAfbIkVVNAlNLEi0Htx0Lf7BeZYk+OeMBmTAtCJ5rhLmbO1Ksed1sTmQ0A34hMN7m5avD45oqY0KADdQNOJhMO1Fvo+AazKGuhlP9pUbFKRqcYmAzo29ODai5upIQZNrAh0ntMMhXKoBfXTwGTFZEC3yC11jOdeOZyW+MGgd6Fezl1XWSYuxcqteEIG9BUIehB8S+PEWDiO7ugHfa0X9LGOHvcT8r1XDzqhPGvReIyO4PWSrH7Q92o5t1U6hi+mjnF9oBP9tFPR7xMY3szTD/pcK+fBV+kY0q6GqR30AQc6z1G4Sk2EftALW8crDpgvnVdYOWyZDOgvGOiuVoNO2oj4uaBvdXJOmB5bfHIcxkwb6HO1Bp006e7xoPtqP8tJlnz5QoFj0ELKQJ/qNeikSTePB93UWKoSRaluNaQM9LFig06a9OljQa+yOa5qg07aM1s16A7EZ9UGnTTp49NBj50ik04Y9DrqgSNcEZUG3YDWX0coiDbp6o+pVmrSTa01dD6TrqozbuK4kwo5iFzu+HDQt7qdrVyD3tcxQ8I3vGjSS/e6n/KUxrojqxdVnb0k7opAJ+DxtTW8x676OMOiTboM6D1k1lPtkRXZ8W6eDTpxuUipWxwu+F2zgjmOFYNuIBp0rD2yelF1/ivGQtMtsMTXqcx57zVMNIInKQM65M441ynI90xQu6b+Xvc/zvtSEef4+JdjrGC3QwR0THUtqrAYHul2qH+p5f4BPvzYqk/FpTwkVyvokEvYiailpntMemQiQf3ba/9aofBUgrjGjtVHIqDPCFO815+KS8j7ecdQ/2uq9RlLh05zyafjrtzbIwH6APFmPct5fFGDMT0a9L1TQXqvw2CQed2tTtA3RFphUqKIqRBwfjTotO9eC+lUGXDQIkhjnaCPCM0Ua++Ky3G5hieDnvDdKyF9UlBETwvSUiPoK0LwBzWKmHK59keDbhOgV5GRm7UYDKggiYAOuQh5U6OIkS6XLtCHLkl6cZ2MNZOKfHd+0Iks5wrRbray70PJknsy6FSe60/hwT0JnoKCtNYHOuQCLE2KmFJK/aNBT5v04v4x1B3WI0gCoGPuitCkiKlY1T8a9AyT/o7XSgbqQG9LYOxAqecGHXTpiipFvMDcD22g55j0bixI1KajvTId9Z72Y7lB3yFhBjRa4R8epZa0gZ5OvBfWzVHNWVqsILGDvmJOnBH+f1fh9+lRLpc60MOYRfpcyqjXmzw4q5fmqkAfQH2rUcMJ1Ty9NDwadNLb/I9BKhKpr3q6MVKRxtn5soIeUEUxr6e4loo0tmeDnup4/zckLhFyIbNbpbM9U0Wg9yDPw6nKlb7IZtD4cNAp5f7XIuTrorOuEJ20cH09oBOce4gHW2mITpeZHg76a/G5pHe9sP8+KAvRyZh1rAb0HpYqN7pCdDpIdw8HnQyE/9b3VhT1VVPbFThI5wOd4txitFGlITptOuzTQacvlfobdUlLumvzDMmgdaoD9B53XtHpqqIngnTzeNCzGuT+dUHlLvybtXmGpI3rawA9UHeCni0BWuylOoVjK/980M+RLoe6Os+Q1E1zBaAvM/JUMi4jITYsJhrUCvpJ0rtRJFZX6BmSGxmKg7566O0DXltRBBZbqQX9LOmdt/wNK5u6XBw9Z1cY9EB+ZHOa80GhxxUwnd56QT9N+jvm5EYdVfSsxWLYsqA7st35wr1hq7Z2GVw2TjHo2S1yX5fF60ArzMWReYVYEvQhkp/yigW2yhqUSTjO7a1m0MlmgsNgfQtFmOmrBX0EZeOwoAfr8f3NUaHHBcrGqQb9TI/cFxnZuZT3ojAERFkMMOgT/WUvXg2o0uOaIBle3aC/hrm7MpiCdZUhIKp+AwQ92JHnugGVHhcmiaIc9EuB+s/1uYqRkR0bqCaIAn3YE37a5QuEdHpcmCSKetDpSqss6ipDQFjaHbPyKaY+3PWOCI1tDi+y+G8+CPTXYLpKUDf6+q5edHG5lwV97ZNa29yIuqzK0AqTRHkA6G/n09eBOkT1VuUaGjnQQwblN6/93PV1usMcxUeAft2o3zIQz8j1kPW1UQb04GzOF7x7ZMGoDK0wjsgzQE+WY0Qy8EpzPSj5v/gn3NbnlU7un0wyuGNwtWRLPw70RFu0yN0UVK5nq1iQQMdaToK+uNXuZpSMsjqdoRUkW/oY0N/7MV9FHXSKFXXrj0rXMA9096bb9sac9L9APU6oZt8GelHQ7/jvkGskbQOdBn249nEi6DaBQWloFRC5n0eBnmqQJputAiswQ8WCtGJOPGdY9CsqGHc2wSkFHRJyPAv0W6H6bbuh8ZAqEAA86D5OQWidWwNdF+hvB+0y6ndLbaaBnlj6eOZrWHS4ozWHArnt63mg30D95oWxWkEfxEDPbHcY4yZ9FKFq0BGCdbR4bySHh4J+A3UTeL5HzWVaVNkJBjpXu3ADvdpxFfTrqPsbXxx0A/eDQc88amgb6A30fNT3axn4rTAvTwZ9+urGEdp2EAe96u/TN9DpDLwdr/zo5ffaGuinRNFIt69orYpAnp14Mug/TMiVbrk5fBjovgjog7QnbZ4Iumug/64dXTjYNi6fBbopAjole3MDvYEukJfzSwOdH/QwyjawNNCfDfoV1C+R3kA/yRDRe+tDA72BfgH1s03wV0hvoJ9lyABOazTQG+j/TcF7btIb6GcZovJxSwNdAnTNLbBHqO/MpDfQTzO0S25ZA/0zQD8bq58OExvopxkKhJs1NdAb6JdRP1NsO1tPVwv6XAx06kQZPB/XQP8c0M9dOBU/BPSuHOgUfbsgL2pBfzXQj8aJW+BtA50b9EUuH6f1BqAG+tWsXH6ofuqhnrmBfkEU5fJx7fTah4H+9t9zT7ucOkelNgbERC8Xl071x60N9Ab6PaOeW2ozHw66ZQed6o8bQwO9gS5j1O3zQXdlQaf2zUqtc1IKummgJ416zCM933nflSZ7SoM+CO1bu+75I0HPfe/h/hPUtbuGoGfDrzszViYf10D/UNBfS5b7Pj0ddMEnmYrm4wKuZUJ0UPPeG+hZW5jTPZPdoUW9eLI10Mvn45Q2OrS31wAjp6S+S36QAgN0l9qdPyGTjyNCtVkp6FsDHUh6ZkZoUOoamvKgy+TjlJZF2vvomJRcGvT+pqhX7hqC7qO/hZCV0JEU6KHe72MRXcIN9BzSh9vE+Icnde+CTuXjnAQxFWdLI8IRaaDTrtEpk67TNUQ9G35v5VQ+TuJDV9wxYxD2o4GeFafnmfRdpcVAvSZ8U8UJ5OOUZktZmzw+CvQ06fbWZuLPZ1SX67kP+uAxR4sely2FlNEb6L/2MlVPz3ORdFoMVOcu17ELIIWdxvoaRqoa6ClzciKE02kxUJmF23+DPx+nMomC8bga6Mlc0In96AQySvCBeXkNALpj371e7jobmbgyNNDRYfpwZx01W4wBEgIiQKfqSJjIR2XaHZJ0b6D/E6YnDrhk5Z81pt1XlPDfB509H+dQSk1yYNocGuiZzntWsmZSeKzFotxZgCvDno9T2Lu4YDK8DfQsvzvTd18UZuNg4Qbij8zMHtGsL7aaMDXbBnpWsJrrxnp92ThULg4CumM+r6owG4fJxTXQs/Nx8c5C0LciVecZgkCnvgEiH6cwtpoxtqOBnmvS/Z3trLc3boLNGAI69RjbwKvW6oytAuBUZQP9lEnPce30pXVBniEKdKoChpBJr+2AIaoo0kDPxDTTtVPXZDnCJgxKchlWnyhqC9JRDcoN9Eypz3SUtN1tMOBcEBDoC2s+Tl2QDgrRG+i5fmOmgdPWezXhWnxQZaudMx+n7TgCKkRvoJ9Ix93N9vQVClLExawo0HnzccpuAYLlShvo2SFcXgynTJA8zsDBGlFWznycsi5lWK60gZ6tQPPkQFdLBvI5MlzHmWEMf5TVRWCKuIGe77tnRYirKkHagblDHOjEV/CBEZ36mhcXmCJuoGcnOTNTQapeCRiBkwX2kFtGZdlral7EvdvZQM/f2fg4QVqQxSbkYZGRL/5R9XAWThE30PPFwDxOkKAPPSNBd4xukSKXC+e5N9D/GuH+iWVFgjQii8rQ45+RT1sqcrmAKRQVoBvBVpP7nUh6BAloMNCgE8X0u/k4RXf1AhWxCtAlZ3P/adFFTd59h2a3sRc6bHwdbKOWvDtSEasA3Qu2iW/37yBRI0gjtIsPfHOLYWtsgV2eVVIRv54IuhFsE3f3Qd+UHEpfsU1iYNAXNnU5aGlT9kDXUAnocvs/3Ac9KBGkHosSGHTGwy2RsyEHNyZkskcF6Ltkm/h90IGXOXCOAD5ohwaduoD7XlJzBa9cmIpLeKoA3Uq6vPN90KF9KGzDgu0aGnTGwy3IhsAivuX6WNBjDXoU8TfqSceNYNcYDjrlYt9T/Bs2OyGeirsgRCpAd5IubwQo+6njElGZVNxQB+gDVzGdOvJeSxaFmuP0YNDFYieL8BdHziPV7J7LNVnHg05Z3p3pI1fT1DRhIys1oM+qQJ+q9w0dXNQZQGd7uSXU39QEjqx09LpLtjJYSEfWWLtv2MMnyAE62+GWvvYKG9igKwK9Lw66xXynKnzDAT8/DtCpjNTGtf4qGt7RqVI9oEul4zCg127S8QadB/TA9ZLyXrdJd+jp6QDdCypai4kK6zbpDAadB3SqOBCZNEgNJt2gZ6cDdHOpjx8N+rksQdUmncGgM4HO9nKLrdmkE+rt4isWikAXqrDZDiOxruLEO8vti0ygE8X0Wy+3VG3SR3iPribQx7Kgz6BFVVBLNxwyzgQ6WzGdymsXDq4mfLFBE+gyJt2iQsKhWpPuWDp0uUBnK6bPtQZX1HEe92jQe8E+cQOzdTsLT4DBQw4b6AtTMd3VegGFZdBAOkC3grGTgTEQxjqjQKZbmthAZzuZ3tcZXLG0+OsCXSId6nECu1YZBXKVpvlAJzTmrRmDz42gBssNuLpAl+hDRur4yFQEvjV6pmYzPtDZTqavNZbYeBarDHT+2GlBOomUySh1XNVx+auMoLOdTI/15eOY3BdtoLPPa4KmZ/CND7W6wbygc51MpzRxocoIU3e/NtDZY6cdmyevzmRwnRLhBZ1KIN7ax+o0MZfDpQ507tjJYMWpNufd8WUNWEFnu+a9sjQK5XCFjwKde/vR0uSqyvewyRE76AuT6aVqoAU0cc81G32g826/g3e42JqKtZExJOUFndpHy6RB5GugE9vFNwpBZ93+HS9LhklCsZHu/akwg872ZvrGdYvNBaXj2aaiEHTWuc34I+T1ZHYX1niUG/QS10rJJkzDzOdcaASd0RAOHBzU4hwSGmcO9YPO1ulD8CXbINczWgSVoPOF6ZZln6lTh4IJOcJeIPqQ2EFnu1aKqNJLnm7ZOPWNTtA91/aPPIfN9hpqOD1zBMEOOt8bTVX4XCtrBKETdC5DuHIp1ArCQMvtn/KDThUN7q2hAp+LSMTF18eCzjQ/w3V6vHwYOLHn/gVAZ3ujiUy9h8KcQyagA/RdxhAOfI0TpUmf+F0KAdC5jtKX97kI+cAoGlVXSXFvf8+4F2VJdwJiLAE6252whUknpAPUcq8XdDweC2uxeyl4ywHx2zghFgF94esoLkh6YC6I6AYdjofh/crlSF8lOJcBncop3r2VpBjpApyrBh2Mx8p99KQU6ZOMAMuAznYnbIJ0xozcIMC5pieZ8Ceo/6tWPfsRpqXIbZFCnEuB7hhPkPclcu9Uvh3XL6LokUVmSY0CDS2hwFXiu9RPCoFOLej2lYIU6UxNWs6LKBfloONcqknkmhGKdBabEaKYEyEFOsfzBjlaxLOcQJIq4KsAnXrzBLQbR/4TWo0HwmYwNPYugkU9KdD5jrElAh1opJgWB2xaQAXo1JMaGDyOrARDjqwXlKTJC9onMdBfrF4KUaLoYpDTw+CbzfWDjsDjyKNmiZspmwGVpCAbccqBHlhPm1Ep0xGqHjfBMowK0Dca9Nt4iHJOl9k8LsnvCIE1DPkAOdCpg16AS2EC0X7X7bCdo9In+ChOBeg2AfpNPI44Z7tIiErJoYx6INJKPLU8QdC5r+ei9g5l1ImwikMPqwB975LjBh6HnDP2SFAr8huzGPGkj0VB574qggrUIVmyxQjrYRWgmzTo1/E4Csl4TyeSknTbaDhqxwzTwiRBZ7/RcaB20Nu7sSKVkeXRwypAn7ucMV/aoCPTx36OIVJrMY5LSBlqRCVA579bl4wXxzu5smC9VD5WGei54zweh7gJnEGmcq43UHekBpn57kCTBZ3/nrdlplEPHJh7rusQHwX6aTwOI1mRW19oy3tNlCbyb3rOi+TZutVOW9yZ/yd+buaF6+SWnrV+pBx0Z+d81PMZdbNstupkpP6eR3/ONg37SO8N60WHwqBTx9hQ+mxJZIfiOYMQJlqOR8ZHiOoAnT6d1v3co95nou73LDxWI52t+u7TpwoK457L+rAltOHI+5TYIg06cQcFrnN5Skid79dsymPiW1tOuYtVgE5r5j9R3rLnGvYkHsM2FjgwesVovBfTrykJCGvClgMyxUn/SDz7J+C8Z6jit13fknplscnPzOtuHScvJYV9oM9Rdl8BNbl2vZ+GK7ZvXl7Cw40Zmqvf3AGobusz9F/Pfj25FWralnXef4hLnyFtxq4HO7ysNkNmDXe0ePjLkm8FrbRi7k66QF+3f3P/WcjgbCS5kn728Jd/OGYuJ1o7uT9jtTaavHgmCnzNyG9dizjvr0RbwteVmv0tcP8Ma3eT54OO7MnfRaypnhrH3lH4f9B/eqrZAfsvdfl7+MLu023Ur40oklv0BWzGLuG8n0H90hgFWDsOcyTfkTxWe+u3oP/0As6xnrXh7lVusKHeyyivtUCLDnkHBdg3c5Hp+xgRk3q8UV4u9UzcKxEPQYezPk6vsoPDalyq9WI9d9ZXxp2Q8/4rVvdavS1yn+Tknkp2DATop+L12jH/KUo7VpTmKVSgrFlfgd8l9UvYRqVqmLIho5SMUNcI/EzZkhUACOtzDZj/8uBhZt3vkvUDctqMJj0IX6zrcGY9rmJfh765ZROaBV29GBKgvzJaRVJRrHtVNO6u5mQfB3uEzixKks77b12M8CLnTS40JrVhJ/YydOKeKJMG/RYdgu6tFOvSlNMnTBiRk3fe//Eib9n1uMlWd1KNALOItkltmX11mXTEC3p1eNU5TrT8/rUku8hPNqmXRj5tGoq8ivFa92vKOKPPET22tE9bg4x0U8ey+z5OtVL+eyxbfy75Y/a1iHuSoWELZd5Zg7JwFvaxLyFyy9eWq69jlAzT7de+oq/jcjtuqvft545ntCdXYtnXjOX8ZHwrl2mYfrfrfSfFv/5l4uw4nOzhEHiQeutz8qdztK5QjBje+x8S/86vf4b3r6T+/ULf/VuyjPm+jbQvtuM3lPJq9+8b+0YT/27zbUM+qeI2G834rbwZa93Stihn/E+AAQAxw1N0izVuXwAAAABJRU5ErkJggg==" alt="SOROH"></div>
+<div class="side"><div>
+<p class="eyebrow">SOROH PARTNERS</p>
+<h1><span>소로를 추천하면</span><br><span>주문마다 수수료를 드려요</span></h1>
+<p class="lead">파트너가 되면 전용 할인코드가 생겨요.<br>코드를 적용해 결제한 주문마다 수수료가 쌓이고<br>성과는 전용 링크에서 매일 확인할 수 있어요.</p>
+<a class="cta" href="https://pf.kakao.com/_yxhxjIn/chat" target="_blank" rel="noopener">카카오톡으로 신청하기</a>
+<p class="small">크리에이터도, 지인에게 추천하는 분도<br class="m"> 신청할 수 있어요.</p>
+<p class="cap" id="brandLine">소로 제로 오미자샷은<br>아침 붓기부터 저녁 붓기까지 한 번에 챙기는<br class="m"> 3중 배합 오미자 스틱이에요.</p>
+</div></div>
+</section>
+
+<section class="band sec"><div class="in">
+<h2>주문이 쌓일수록 요율이 올라가요</h2>
+<p class="sub">할인코드·쿠폰이 적용된 뒤 고객이 실제로 결제한 금액에서<br class="m"> 배송비를 뺀 금액에 요율을 곱해요.<br>소로 공식몰 첫 구매 주문은<br class="m"> 요율이 더 높아요.</p>
+<div class="tiers">
+<div><h3>스타터</h3><p class="cond">시작하면 기본</p><div class="r1 num">12%<small>첫 구매</small></div><div class="r2 num">6%<small>재구매</small></div></div>
+<div><h3>실버</h3><p class="cond">전월 유효 주문 10건 이상</p><div class="r1 num">14%<small>첫 구매</small></div><div class="r2 num">7%<small>재구매</small></div></div>
+<div><h3>골드</h3><p class="cond">전월 유효 주문 30건 이상</p><div class="r1 num">16%<small>첫 구매</small></div><div class="r2 num">8%<small>재구매</small></div></div>
+<div><h3>블랙</h3><p class="cond">전월 유효 주문 60건 이상</p><div class="r1 num">18%<small>첫 구매</small></div><div class="r2 num">9%<small>재구매</small></div></div>
+</div>
+<div class="two">
+<ul class="rules">
+<li>등급은 전월에 코드를 적용해 결제한 유효 주문 수로 정해요(첫 구매·재구매 포함).<br>매월 1일에 다시 계산하고 그달 주문부터 새 요율이 적용돼요.</li>
+<li>지금 등급의 기준 건수에 2개월 연속 못 미치면<br class="m"> 한 단계 내려가요.</li>
+<li>취소·반품한 주문은 수수료에서 빠져요.<br>말일 확정 뒤 취소·반품되면<br class="m"> 취소·반품된 달 수수료에서 차감해요.<br>본인이 구매한 주문도 소로가 확인하면 제외돼요.</li>
+</ul>
+<div class="pay2"><h3>정산은 이렇게 해요</h3><ol>
+<li>매월 말일에 주문을 확정해요.</li>
+<li>다음 달 15일에 지급해요.</li>
+<li>사업소득 3.3%를 원천징수한 뒤 지급해요.</li>
+</ol></div>
+</div>
+</div></section>
+
+<section class="band sec tools"><div class="in tgrid">
+<div>
+<div class="big5 num">5%</div>
+<h2 style="margin-top:10px">추천받은 분은<br>5% 더 할인돼요</h2>
+<p class="sub" style="margin-top:14px">파트너마다 전용 할인코드가 있어요.<br>소로 공식몰 주문서의 할인코드 칸에 입력하고<br class="m"> 「적용하기」를 누르면 5% 추가 할인이 돼요.</p>
+<span class="chip">쿠폰과 함께 쓸 수 있어요</span>
+<p class="sub" style="margin-top:14px;font-size:14px">전용 코드는 신청 후 소로가 확인하고<br class="m"> 발급해 드려요.</p>
+</div>
+<div>
+<h2 style="font-size:22px">신청부터 정산까지 세 단계예요</h2>
+<ol class="steps">
+<li><span><b>카카오톡으로 신청해요</b><br>소로 카카오 채널에 「파트너 신청」과<br class="m"> 활동 채널을 보내 주세요.<br>채널이 있으면 계정 링크를, 없으면<br class="m"> 「지인 추천」이라고 남겨 주세요.</span></li>
+<li><span><b>코드와 링크를 받아요</b><br>소로가 확인한 뒤 전용 할인코드와<br class="m"> 성과 확인 링크를 보내 드려요.</span></li>
+<li><span><b>추천하고 정산받아요</b><br>할인코드를 적용해 결제한 주문마다<br class="m"> 수수료가 쌓여요.<br>매월 말일에 확정하고<br class="m"> 다음 달 15일에 지급해요.</span></li>
+</ol>
+<a class="cta" href="https://pf.kakao.com/_yxhxjIn/chat" target="_blank" rel="noopener" style="margin-top:26px">카카오톡으로 신청하기</a>
+</div>
+</div></section>
+
+<section class="band sec"><div class="in">
+<h2>이런 분과 함께하고 싶어요</h2>
+<div class="cards">
+<div class="card"><span class="tag">크리에이터</span><h3>인스타·유튜브·블로그에서<br>콘텐츠를 만드는 분</h3><ul>
+<li>평소 쓰던 제품을 솔직하게 소개하는 분</li>
+<li>팔로워에게 코드를 알려 주고 싶은 분</li>
+<li>내 채널 결에 맞게 풀어내고 싶은 분</li></ul>
+<p class="cap">대가성 게시물에는 첫 부분에<br class="m"> 「광고」 표기가 필요해요.</p></div>
+<div class="card"><span class="tag">앰배서더</span><h3>지인에게 추천하고 싶은<br>소로 고객</h3><ul>
+<li>이미 마셔 보고 만족한 분</li>
+<li>친구·가족·직장 동료에게 알려 주고 싶은 분</li>
+<li>채널이 없는 분도 괜찮아요</li></ul>
+<p class="cap">신청할 때 활동 채널에<br class="m"> 「지인 추천」이라고 보내 주세요.<br>SNS·블로그·카페에 코드를 올릴 때도<br class="m"> 첫 부분에 「광고」 표기가 필요해요.</p></div>
+</div>
+</div></section>
+
+<section class="band sec"><div class="in">
+<h2>자주 묻는 질문</h2>
+<div class="faq">
+<details><summary>어떻게 신청하나요?</summary><p>소로 카카오 채널에 「파트너 신청」과 활동 채널을 보내 주세요. 계정 링크나 「지인 추천」 중 하나면 돼요. 소로가 확인한 뒤 할인코드와 전용 링크를 발급해 드려요.</p></details>
+<details><summary>추천받은 분은 어떻게 할인받나요?</summary><p>소로 공식몰 주문서의 할인코드 칸에 파트너 코드를 입력하고 「적용하기」를 누르면 5% 추가 할인이 돼요. 쿠폰과 함께 쓸 수 있어요.</p></details>
+<details><summary>수수료는 어떻게 계산하나요?</summary><p>고객이 실제로 결제한 금액(할인코드·쿠폰이 적용된 뒤의 금액)에서 배송비를 뺀 금액에 등급별 요율을 곱해요. 소로 공식몰에서 처음 주문하는 고객과 재주문 고객의 요율이 달라요. 취소·반품한 주문은 빠지고, 말일 확정 뒤 취소·반품되면 취소·반품된 달 수수료에서 차감해요. 본인이 구매한 주문도 소로가 확인하면 제외돼요.</p></details>
+<details><summary>등급은 어떻게 올라가나요?</summary><p>전월에 코드를 적용해 결제한 유효 주문 수(첫 구매·재구매 포함)로 정해요. 10건 이상이면 실버, 30건 이상이면 골드, 60건 이상이면 블랙이에요. 매월 1일에 다시 계산하고 그달 주문부터 새 요율이 적용돼요. 지금 등급의 기준 건수에 2개월 연속 못 미치면 한 단계 내려가요.</p></details>
+<details><summary>수수료는 언제 받나요?</summary><p>매월 말일에 주문을 확정하고, 다음 달 15일에 지급해요. 사업소득 3.3%를 원천징수한 뒤 지급해요.</p></details>
+<details><summary>성과는 어디서 확인하나요?</summary><p>발급받은 전용 링크로 언제든 볼 수 있어요. 주문·수수료·등급이 매일 아침 갱신돼요. 구매자 개인정보는 보이지 않아요.</p></details>
+<details><summary>게시물에 꼭 표기해야 하는 게 있나요?</summary><p>수수료를 받고 올리는 게시물은 대가성 게시물이에요. 「광고」처럼 대가를 받았다는 표기를 게시물 제목이나 첫 부분에 넣어 주세요. 더보기나 댓글에만 적으면 안 돼요. 영상은 시작과 끝에 말이나 자막으로 알려 주세요. 공정위 추천·보증 심사지침에 따른 내용이에요.</p></details>
+<details><summary>제품은 어떻게 소개하면 되나요?</summary><p>직접 마셔 본 느낌으로 솔직하게 이야기해 주세요. 「붓기가 빠진다」처럼 효과를 단정하거나 질병을 낫게 한다는 표현은 쓰지 말아 주세요.</p></details>
+</div>
+</div></section>
+
+<section class="band endcta" style="background:var(--redbg)"><div class="in">
+<h2>소로와 함께할 준비가 됐다면</h2>
+<p>카카오톡에 「파트너 신청」과<br class="m"> 활동 채널만 보내 주세요.</p>
+<a class="cta" href="https://pf.kakao.com/_yxhxjIn/chat" target="_blank" rel="noopener">카카오톡으로 신청하기</a>
+<p class="small" style="margin-top:18px">이미 파트너라면 받은 전용 링크에서<br class="m"> 성과를 볼 수 있어요.</p>
+</div></section>
+<footer class="band"><div class="in">© SOROH · 소로 파트너 프로그램</div></footer>
+</div>
+
+<section id="login" hidden>
 <div class="pic" role="img" aria-label="흰 옷을 입은 여성이 소로 제로 오미자샷 스틱을 입에 물고 있는 모습"><img class="logo" src="data:image/png;base64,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" alt="SOROH"></div>
 <div class="side">
 <div id="gate">
@@ -158,7 +306,7 @@ footer{padding-block:28px 40px;color:var(--mut);font-size:13px}
 <p class="lead">내 할인코드로 들어온 주문과 수수료를 확인하는 곳이에요.<br>구매하신 분의 개인정보는 보이지 않아요.</p>
 <p class="gmsg" id="msg" role="status">소로에서 받은 전용 링크로 열어 주세요.</p>
 <p class="err" id="err" role="alert"></p>
-<p class="note">링크를 잃어버리셨다면 <a href="http://pf.kakao.com/_yxhxjIn/chat">소로 카카오 채널</a>로 문의해 주세요.<br>전용 링크는 다른 분께 공유하지 말아 주세요.</p>
+<p class="note">링크를 잃어버리셨다면 <a href="https://pf.kakao.com/_yxhxjIn/chat">소로 카카오 채널</a>로 문의해 주세요.<br>전용 링크는 다른 분께 공유하지 말아 주세요.</p>
 <div class="demo" id="demo" hidden>가짜 데이터로 만든 견본 페이지예요.<br><a href="#DEMO01.soroh-demo-2026">견본 링크로 열어 보기</a></div>
 </div>
 </div>
@@ -219,10 +367,10 @@ footer{padding-block:28px 40px;color:var(--mut);font-size:13px}
 <h3>팔로워가 샀다는데 목록에 없나요?</h3>
 <p>코드를 입력만 하고<br class="m"> 「적용하기」를 누르지 않았거나,<br class="m"> 코드 없이 결제한 경우일 수 있어요.</p>
 <p>구매한 날짜와 결제금액을 보내 주시면<br class="m"> 매월 말 정산 전에 확인해 반영해 드려요.<br>구매하신 분의 이름·연락처는<br class="m"> 보내지 않으셔도 돼요.</p>
-<a class="kakao" href="http://pf.kakao.com/_yxhxjIn/chat">카카오 채널로 문의하기</a>
+<a class="kakao" href="https://pf.kakao.com/_yxhxjIn/chat">카카오 채널로 문의하기</a>
 </div>
 <ul class="rules">
-<li><b>수수료 기준</b>배송비를 뺀 결제금액 × 내 수수료율<br>소로 첫 구매 고객과 재구매 고객의 요율이 달라요<br>취소·반품 주문과 본인 구매는 빠져요</li>
+<li><b>수수료 기준</b>배송비를 뺀 결제금액 × 내 수수료율<br>소로 첫 구매 고객과 재구매 고객의 요율이 달라요<br>취소·반품 주문과 본인 구매는 빠지고, 확정 뒤 취소·반품은 그 달 수수료에서 차감돼요</li>
 <li><b>등급</b>매월 1일, 지난달 유효 주문 수로 등급이 정해져요<br>기준에 2개월 연속 못 미치면 한 단계 내려가요</li>
 <li><b>확정과 지급</b>매월 말일에 확정해 다음 달 15일에 지급해요</li>
 <li><b>세금</b>사업소득 3.3%를 원천징수한 뒤 지급해요</li>
@@ -233,7 +381,7 @@ footer{padding-block:28px 40px;color:var(--mut);font-size:13px}
 
 <script>
 {
-const D = {"updated":"2026-12-16 17:00","start":"2026-12-01","iter":310000,"sample":false,"box":{"bfaeb2ba309d97f27df0cd59cb9c657a34e5ec45ed2b9947d51fcda809bd6dd2":{"s":"LevasBv61T8LhXSW2ZcyKw==","i":"0FcTi2E0/iLe3A04","c":"KLnPZs1cqlzm2ik3Mpa+Q8kdSH0i/iFRnmnN7Q5PQziVqzLfMSastKSiqUBkF3dzGYacUgTwIrZtgciuTCCvf9q8OVtzucni5Xou6oCpF5rpeNPXcTD9h2VJphYpaqrtKQan2C5T6O+8Kvdzr/nHHPLQjnsO97s2Ph5BTR2TR6OIhqwmcT0yQlaGJRfCHiE9CvsQr+4loAADhVGnoJRZyheewgmq+D7uITdrht4x3Er7YTcjR3KE0Kh9tFmeVGrisQ8Ehe1W5bju35Qzo5tazyufM/GbfUXJqg3Zzlwgt1yymuATREL2xBm7CxmmL+dWSTJw/ELWFy0ELtSPJz8hbGbjZtrWRScgYL/EDFnSqrLGnUKb9rM8riJAqiqd1zXgavf57bPOSRADWCBNajOM0dlFGz+JJgIZePwV8GrqBcrfoGiXbcPk4HJHPLLjUf2U5Z/T3fYfO3/zMRFyvxtlvunX35RiFrqHnLWKYLfWkIdO7V4a17wLzYicl5+gkKI7UHEbR665FNSwHj8i0PTpKm/yRbVu0molAE0P4277l65HWjsKKpD8I18AUF+KDeZZpmzlDwSDHIImuqhsHiggs22wGAb6gQkyOpan0JeXuxXbH7RyCcGDxMqYmIlhBRWbD4m/PU9wM0RzX0OesGZ9OUQbObwu8WSJMJSD1pYyqsyMTO+h5bN08HQX7/HrtkkW6wpX3TLRze8kOk40FfvSeagbLDt2m1IyZBHaLCF/DfLuxrgv"}}};
+const D = {"updated":"2026-12-16 17:49","start":"2026-12-01","iter":310000,"sample":false,"box":{"bfaeb2ba309d97f27df0cd59cb9c657a34e5ec45ed2b9947d51fcda809bd6dd2":{"s":"e4S1WhZyI13JUYO6/zOExw==","i":"9Lsrw4W+5Rt++8O2","c":"kU8tejC5liXGgT4j7DSz4fWY+JVknRGeRkmZkPiUdjqyVJ9+ZhrqHXDNqu/e+h2tNU1XDI+sDHmIG1uKYpXy+0Jjgi7ehGv1Z2FRVdYNc0uohY85jxtQdJ2wk/mkz7uu+CDC2brCrmuYuxd7mmkP0QalqKw78WGjWafRQmTEq+Xum3fXFvgHM37NyLh8C3tAnpsD2uvtnYtAWo9suKHktLREguk29jQ7uytrxya9U3dA/4b+TlDYjpMmzcrGaK1DoIsQyJ/utEqSf6ms8OAxf/ta8vmONE2H9jjZ2q+ebBq0GhBBeuHE/cQVLqetlZ2yrXYOk08g1JXq5Ny8+n6hqvaACAV5dbtTH1n3tEI9dX1Ykmnz9EqoD+iMur/Jr2mrcjEX6YlvUtkC/90duhdKnJrHK+jbDZkrqj51ohel/hky1LfjTvfUcnFHXptdPmd3vPrl+PX50UvW13JkQI+w7R/lUIVActW2vGCNLf+4CuoP5Gftwvfie+3fEN/rswo2P1jOus25Rzb3z9EFxgvOWJxVqUvq5hpRiu+NnJM/Y81/rS+aavRR6/owejFt9p4TlckxTo8pFQN9cJBzTswxowHIL8fJYo2cVjoBX3pE1LBHUmsyqfL8GweADnhhiEc8APJhQPMLSdPc58J0PKTkVhwWjuxRsczv2hB7hSnHvN7PJUdYtn7ba1MstpzLTX/PbXXAT6qoxsJ6GwydyaxL/ws5r0EoZcidf2yB7kAFTSDrHx6Q"}}};
 const $ = (id) => document.getElementById(id);
 const won = (n) => n.toLocaleString('ko-KR') + '원';
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -269,12 +417,13 @@ const payDay = (k) => { const y = +k.slice(0, 4), m = +k.slice(5); return m === 
 const fmtD = (d) => `${Number(d.slice(5, 7))}월 ${Number(d.slice(8, 10))}일`;
 const isOff = (o) => o.status === '취소' || o.status === '반품' || o.status === '제외';
 const sum = (a, k) => a.reduce((s, o) => s + o[k], 0);
+const isDed = (o) => /차감$/.test(o.status); // 12/16 사용자: 확정 뒤 취소·반품은 취소·반품된 달에 차감
 
 function render() {
   const M = months();
   const rows = P.orders.filter((o) => tab === 'all' || ym(o.date) === M[tab]);
-  const live = rows.filter((o) => !isOff(o));
-  const fee = sum(live, 'fee'), nw = live.length ? Math.round(live.filter((o) => o.new).length / live.length * 100) : 0;
+  const live = rows.filter((o) => !isOff(o)), ord = live.filter((o) => !isDed(o));
+  const fee = sum(live, 'fee'), nw = ord.length ? Math.round(ord.filter((o) => o.new).length / ord.length * 100) : 0;
   $('tabs').innerHTML = [['this', '이번 달'], ['last', '지난달'], ['all', '전체']]
     .map(([k, l]) => `<button type="button" data-k="${k}" aria-pressed="${k === tab}">${l}</button>`).join('');
   $('klab').textContent = { this: `${mLabel(M.this)} 예정 수수료`, last: `${mLabel(M.last)} 확정 수수료`, all: '전체 기간 수수료' }[tab];
@@ -282,9 +431,9 @@ function render() {
   $('kpay').hidden = tab === 'all';
   $('kpay').textContent = tab === 'this' ? `${payDay(M.this)} 지급 예정 · 말일에 확정돼요` : `${payDay(M.last)} 지급`;
   $('figs').innerHTML = [
-    ['주문', `${live.length}건`, ''],
-    ['결제금액', won(sum(live, 'amount')), ''],
-    ['첫 구매 고객', live.length ? `${nw}%` : '–', `<div class="meter"><i style="width:${nw}%"></i></div>`],
+    ['주문', `${ord.length}건`, ''],
+    ['결제금액', won(sum(ord, 'amount')), ''],
+    ['첫 구매 고객', ord.length ? `${nw}%` : '–', `<div class="meter"><i style="width:${nw}%"></i></div>`],
   ].map(([l, v, x]) => `<div><span>${l}</span><b class="num">${v}</b>${x}</div>`).join('');
 
   const byM = {};
@@ -313,8 +462,8 @@ ${T.fixed ? '<p>계약 요율이 적용되고 있어요.</p>' : ''}`;
   $('list').innerHTML = rows.length ? rows.map((o) => {
     const x = isOff(o);
     return `<div class="row${x ? ' off' : ''}"><div class="d num">${esc(o.date.slice(5).replace('-', '.'))} · ${esc(o.no)}</div>
-<div class="it">${esc(o.item)}${o.new ? '<span class="pill">첫 구매</span>' : ''}<small class="st">${esc(o.status)}${o.rate != null && !x ? ` · ${o.new ? '첫 구매' : '재구매'} ${o.rate}%` : ''}</small></div>
-<div class="a num">${won(o.amount)}</div><div class="f num">${x ? '수수료 제외' : '+' + won(o.fee)}</div></div>`;
+<div class="it">${esc(o.item)}${o.new && !isDed(o) ? '<span class="pill">첫 구매</span>' : ''}<small class="st">${esc(o.status)}${o.rate != null && !x ? ` · ${o.new ? '첫 구매' : '재구매'} ${o.rate}%` : ''}</small></div>
+<div class="a num">${won(o.amount)}</div><div class="f num">${x ? '수수료 제외' : o.fee < 0 ? '−' + won(-o.fee) : '+' + won(o.fee)}</div></div>`;
   }).join('') : '<div class="empty">이 기간에 내 코드로 들어온<br class="m"> 주문이 아직 없어요.<br>아래 할인 코드 문구로<br class="m"> 첫 주문을 만들어 보세요.</div>';
 }
 
@@ -334,8 +483,14 @@ async function openFromLink() {
   $('promoTxt').textContent = `소로 공식몰 주문서 할인코드에 ${P.code} 입력 후 「적용하기」를 누르면 ${P.discount} 추가 할인 (쿠폰과 함께 사용 가능)`;
   $('login').style.display = 'none'; $('view').style.display = 'block'; tab = 'this'; render(); scrollTo(0, 0);
 }
-addEventListener('hashchange', openFromLink);
-openFromLink();
+// 해시(코드.키)가 없으면 모집 화면, 있으면 조회 시도
+function route() {
+  const has = decodeURIComponent(location.hash.slice(1)).indexOf('.') > 0;
+  $('recruit').hidden = has || !!P; $('login').hidden = !has || !!P;
+  if (has && !P) openFromLink();
+}
+addEventListener('hashchange', route);
+route();
 
 document.addEventListener('click', async (e) => {
   const b = e.target.closest('[data-cp]'); if (!b || !P) return;
