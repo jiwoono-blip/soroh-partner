@@ -418,7 +418,7 @@ footer{padding-block:28px 40px;color:var(--mut);font-size:13px}
 <div class="side">
 <div id="gate">
 <h1>소로 파트너 성과 조회</h1>
-<p class="lead">내 할인코드로 들어온 주문과 수수료를 확인하는 곳이에요.<br>구매하신 분의 개인정보는 보이지 않아요.</p>
+<p class="lead">내 할인코드로 들어온 주문과 리워드를 확인하는 곳이에요.<br>구매하신 분의 개인정보는 보이지 않아요.</p>
 <p class="gmsg" id="msg" role="status">소로에서 받은 전용 링크로 열어 주세요.</p>
 <p class="err" id="err" role="alert"></p>
 <p class="note">링크를 잃어버리셨다면 <a href="https://pf.kakao.com/_yxhxjIn/chat">소로 카카오 채널</a>로 문의해 주세요.<br>전용 링크는 다른 분께 공유하지 말아 주세요.</p>
@@ -485,7 +485,7 @@ footer{padding-block:28px 40px;color:var(--mut);font-size:13px}
 <a class="kakao" href="https://pf.kakao.com/_yxhxjIn/chat">카카오 채널로 문의하기</a>
 </div>
 <ul class="rules">
-<li><b>수수료 기준</b>배송비를 뺀 결제금액 × 내 수수료율<br>소로 첫 구매 고객과 재구매 고객의 요율이 달라요<br>취소·반품 주문과 본인 구매는 빠지고, 확정 뒤 취소·반품은 그 달 수수료에서 차감돼요</li>
+<li><b>리워드 기준</b>배송비를 뺀 결제금액 × 내 요율<br>소로 첫 구매 고객과 재구매 고객의 요율이 달라요<br>취소·반품 주문과 본인 구매는 빠지고, 확정 뒤 취소·반품은 그 달 리워드에서 차감돼요</li>
 <li><b>등급</b>매월 1일, 지난달 유효 주문 수로 등급이 정해져요<br>기준에 2개월 연속 못 미치면 한 단계 내려가요</li>
 <li><b>확정과 지급</b>매월 말일에 확정해 다음 달 15일에 지급해요</li>
 <li><b>세금</b>사업소득 3.3%를 원천징수한 뒤 지급해요</li>
@@ -496,7 +496,7 @@ footer{padding-block:28px 40px;color:var(--mut);font-size:13px}
 
 <script>
 {
-const D = {"updated":"2026-12-17 07:23","start":"2026-12-01","iter":310000,"sample":false,"box":{"bfaeb2ba309d97f27df0cd59cb9c657a34e5ec45ed2b9947d51fcda809bd6dd2":{"s":"K8GVOzGcHFz6DIy8B9fYQQ==","i":"ww2oAG3yPTaDbO5z","c":"cAIFA7PSD+2AN26CWPtyFxoU8aom37xL28/bTnykkzTT0CG5HSF0TZku2WUbhrBkd82tTOjyxebRYrRZQikpi1K1fqBpTu6c4YCuP92P51+Gw1r4C1+OtiGF20KVLhuvNg3dw7iSp2oc8CMjEPjwdEEKJD8mpaZwe3j55W680pu+jh/hoOU+G8ofSq90vQn11Wwxltj+z64tPIyMgNXU7KT96xtx2/wa2thcX0A59Sf3QQWhblAvpiYi5vhk3BnkRzA5P/ETvzyQ0UmxHT8EhADffpbUut4A5xXDd834GO00QOjPGJVcSOu4PVicK3oDuJmwKrJqIWbs4v3r4oLn1ijCAVEeorl3PKKM/R99kgNnh4foLUOqKdEqbH4VMK2qSHNb0uOcPlK47H0vEIV1uoI81nwlsTzVN3zDq1L3AbFlhyemC5SEsw6PBZVKyZGCPO/7uqTH6/NMdjeSzHTOD2CD8UC5GuGMzt63xFXQQZDw5AMjmibBIGR9jGfOnRJeS1mDImC01WGKfadhkUEzITzYjCUEMxMloEJeqVGrhTNFp+N6XDLDL1dQxNg/nWl6L4gfYkWFLPFTK15/XBhiG6Pr1EC06sW4R5dY7H0X8lILuVRg9v37ZDTyjLIT7x4JYf8vEkLGenAGElrg9q4fki7WtKrvt+G0c51vP7KAHR5aH9NFAPQgB4YAqqf7RosT9wpq/iu6p9pUBIPyHv9Dn5MlUlgMpZSKGdKEIl2XhCclO2XJ"}}};
+const D = {"updated":"2026-12-17 07:23","start":"2026-12-01","iter":310000,"sample":false,"box":{"bfaeb2ba309d97f27df0cd59cb9c657a34e5ec45ed2b9947d51fcda809bd6dd2":{"s":"a9mJW3bWVy2JkM/C3J5euQ==","i":"0EhqEHN1R+aXGCUc","c":"8OWh+vbbZb8TKEByfCTtqebuLb1RSz5QCSsJP5EhLuMz2R47RpZW6/9plPXGpvuU8+H4xOewsQ9cvT7NpupU//n6HB1je03GhSZyWhOAzamVKS1o/Ylu17MQnDIpS2nng30QgAcv2b88n34+kSKgNFrYom89LEVihWlfbpNsw7kYAfnHTDJYcrPqAO8RhQ5rgeZDEE/+d5iAI1y4sH/4XGxFT1iYeXQL+rRIoZHAnBpaDVmZbKniDZj6wRgJBlybgQ3MoNJ3NmCN8wwdfQNPvg9udeAm2ZSLB0pRBrVOP7/f8+v4QctX3qtkk16GfcZSxr2L3PGrOjbye/+70qiQIJFJWYfGHbfiLrJvuT1M086VB4iVBp3Ce7+6rjv+KYgVValqpGgEKW8iKhKzSWd8+m85aWe3kMwHYbwK3ZuH387h/3eGMwFCES2LaFyLjhIp1Fw+Q29/DEn5dKrwk3CsDrz2EzKM6sKZOeqFlMXpptGwe9IeLwHbfeX/S1OJPN+VEEVRJfxqqfgwZMLAne9l+gBZ4KonxFJuQQGagHQo8GNfZCWhHMOB16i8k44kgiom3BA9qONraYy8Coa4C+VNDqZmQJOmDaH9WT/l0GtGgO3UA+sLd5EQNDXHw1pW7uYVRB4CcRP1TBz6YnGbq2q4GTEbTA+fXe7XkZXq7HNuuRXema37FMSNZDAX9RjDfeBXS7g74bJS8vL/mwOIpA0JG2UZhbbPjQvwMoVIzlW1ucWwHpNE"}}};
 const $ = (id) => document.getElementById(id);
 const won = (n) => n.toLocaleString('ko-KR') + '원';
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -541,7 +541,7 @@ function render() {
   const fee = sum(live, 'fee'), nw = ord.length ? Math.round(ord.filter((o) => o.new).length / ord.length * 100) : 0;
   $('tabs').innerHTML = [['this', '이번 달'], ['last', '지난달'], ['all', '전체']]
     .map(([k, l]) => `<button type="button" data-k="${k}" aria-pressed="${k === tab}">${l}</button>`).join('');
-  $('klab').textContent = { this: `${mLabel(M.this)} 예정 수수료`, last: `${mLabel(M.last)} 확정 수수료`, all: '전체 기간 수수료' }[tab];
+  $('klab').textContent = { this: `${mLabel(M.this)} 예정 리워드`, last: `${mLabel(M.last)} 확정 리워드`, all: '전체 기간 리워드' }[tab];
   $('kfee').innerHTML = `${fee.toLocaleString('ko-KR')}<small>원</small>`;
   $('kpay').hidden = tab === 'all';
   $('kpay').textContent = tab === 'this' ? `${payDay(M.this)} 지급 예정 · 말일에 확정돼요` : `${payDay(M.last)} 지급`;
@@ -554,7 +554,7 @@ function render() {
   const byM = {};
   P.orders.filter((o) => !isOff(o)).forEach((o) => { byM[ym(o.date)] = (byM[ym(o.date)] || 0) + o.fee; });
   const ks = Object.keys(byM).sort().reverse(), mx = Math.max(1, ...Object.values(byM));
-  $('months').innerHTML = tab === 'all' && ks.length ? '<h3>월별 수수료</h3>' + ks.map((k) =>
+  $('months').innerHTML = tab === 'all' && ks.length ? '<h3>월별 리워드</h3>' + ks.map((k) =>
     `<div class="mrow"><span>${esc(mLabel(k))}</span><div class="tr"><i style="width:${Math.round(byM[k] / mx * 100)}%"></i></div><b class="num">${won(byM[k])}</b></div>`).join('') : '';
 
   const T = P.tier;
@@ -573,12 +573,12 @@ ${T.fixed ? '<p>계약 요율이 적용되고 있어요.</p>' : ''}`;
   }
 
   const off = rows.length - live.length;
-  $('lsub').textContent = rows.length ? `${rows.length}건${off ? ` · 취소·반품 ${off}건은 수수료에서 빠졌어요` : ''}` : '';
+  $('lsub').textContent = rows.length ? `${rows.length}건${off ? ` · 취소·반품 ${off}건은 리워드에서 빠졌어요` : ''}` : '';
   $('list').innerHTML = rows.length ? rows.map((o) => {
     const x = isOff(o);
     return `<div class="row${x ? ' off' : ''}"><div class="d num">${esc(o.date.slice(5).replace('-', '.'))} · ${esc(o.no)}</div>
 <div class="it">${esc(o.item)}${o.new && !isDed(o) ? '<span class="pill">첫 구매</span>' : ''}<small class="st">${esc(o.status)}${o.rate != null && !x ? ` · ${o.new ? '첫 구매' : '재구매'} ${o.rate}%` : ''}</small></div>
-<div class="a num">${won(o.amount)}</div><div class="f num">${x ? '수수료 제외' : o.fee < 0 ? '−' + won(-o.fee) : '+' + won(o.fee)}</div></div>`;
+<div class="a num">${won(o.amount)}</div><div class="f num">${x ? '리워드 제외' : o.fee < 0 ? '−' + won(-o.fee) : '+' + won(o.fee)}</div></div>`;
   }).join('') : '<div class="empty">이 기간에 내 코드로 들어온<br class="m"> 주문이 아직 없어요.<br>아래 할인 코드 문구로<br class="m"> 첫 주문을 만들어 보세요.</div>';
 }
 
@@ -591,7 +591,7 @@ async function openFromLink() {
   $('err').textContent = ''; $('msg').textContent = '여는 중이에요…';
   P = await unlock(h.slice(0, dot), h.slice(dot + 1));
   if (!P) { $('msg').textContent = ''; $('err').textContent = '열 수 없는 링크예요. 새 링크가 발급됐을 수 있으니 소로에 문의해 주세요.'; return; }
-  $('nm').innerHTML = `${esc(P.name)}님<small> · ${P.tier ? esc(P.tier.tier) : `수수료 ${esc(P.rate)}%`}</small>`;
+  $('nm').innerHTML = `${esc(P.name)}님<small> · ${P.tier ? esc(P.tier.tier) : `요율 ${esc(P.rate)}%`}</small>`;
   $('fresh').innerHTML = `${esc(D.updated)}까지 들어온 주문이에요.<br>그 뒤 주문은 다음 날 아침에 반영돼요.`;
   $('codeTxt').textContent = P.code;
   $('dsTxt').textContent = `팔로워 ${P.discount} 추가 할인 · 쿠폰과 함께 사용 가능${P.end ? ` · ${fmtD(P.end)}까지` : ''}`;
